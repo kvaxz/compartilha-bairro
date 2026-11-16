@@ -1,0 +1,20 @@
+<datalist id="lista-bairros">
+    <option value="Amambaí">
+    <option value="Bandeirantes">
+    <option value="Carandá Bosque">
+    <option value="Centro">
+    <option value="Chácara Cachoeira">
+    <option value="Coronel Antonino">
+    <option value="Cruzeiro">
+    <option value="Jardim dos Estados">
+    <option value="Jardim Veraneio">
+    <option value="Monte Castelo">
+    <option value="Nova Lima">
+    <option value="Santa Carolina">
+    <option value="Santa Fé">
+    <option value="Santo Antônio">
+    <option value="São Francisco">
+    <option value="Tiradentes">
+    <option value="Universitário">
+    <option value="Vila Almeida">
+</datalist>
